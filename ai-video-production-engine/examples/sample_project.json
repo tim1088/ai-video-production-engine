@@ -1,0 +1,16 @@
+{
+  "title": "The Last Train Home",
+  "format": "short",
+  "target_duration_seconds": 45,
+  "visual_style": "stylized cinematic 3D animation",
+  "scenes": [
+    {
+      "id": "scene-001",
+      "duration_seconds": 8,
+      "location": "quiet train platform at dusk",
+      "action": "A lone character waits as warm lights flicker on.",
+      "camera": "slow wide establishing shot",
+      "audio": ["distant train ambience", "soft atmospheric music"]
+    }
+  ]
+}
